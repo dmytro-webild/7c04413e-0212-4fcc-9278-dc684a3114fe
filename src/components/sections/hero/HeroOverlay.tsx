@@ -6,6 +6,7 @@ import AvatarGroup from "@/components/ui/AvatarGroup";
 
 type HeroOverlayProps = {
   tag: string;
+  keywords?: string[];
   title: string;
   description: string;
   primaryButton: { text: string; href: string };
@@ -17,6 +18,7 @@ type HeroOverlayProps = {
 
 const HeroOverlay = ({
   tag,
+  keywords,
   title,
   description,
   primaryButton,
@@ -27,10 +29,14 @@ const HeroOverlay = ({
   avatarsLabel,
   textAnimation,
 }: HeroOverlayProps) => {
+  const hasKeywords = Boolean(keywords && keywords.length > 0);
+
   return (
     <section
       aria-label="Hero section"
-      className="relative w-full min-h-[90vh] lg:h-svh overflow-hidden flex flex-col justify-center mb-20"
+      className={`relative w-full min-h-[90vh] lg:min-h-svh overflow-hidden flex flex-col mb-20 ${
+        hasKeywords ? "justify-between" : "justify-center"
+      }`}
     >
       <HeroBackgroundSlot />
       <ImageOrVideo
@@ -44,7 +50,29 @@ const HeroOverlay = ({
         aria-hidden="true"
       />
 
-      <div className="relative z-10 w-content-width mx-auto py-16 md:py-24">
+      {hasKeywords && keywords && (
+        <div className="relative z-10 w-content-width mx-auto pt-22 md:pt-24">
+          <div
+            aria-label="Palabras clave"
+            className="flex flex-wrap items-center justify-center gap-2 md:gap-2.5"
+          >
+            {keywords.map((keyword) => (
+              <span
+                key={keyword}
+                className="px-3.5 py-1.5 text-xs md:text-sm font-medium text-white rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-[0_6px_18px_rgba(0,0,0,0.22),inset_0_1px_0_rgba(255,255,255,0.22)] whitespace-nowrap"
+              >
+                {keyword}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div
+        className={`relative z-10 w-content-width mx-auto ${
+          hasKeywords ? "my-auto py-8 md:py-10" : "py-16 md:py-24"
+        }`}
+      >
         <div className="flex flex-col gap-4 w-full md:w-6/10 lg:w-1/2 xl:w-[48%]">
           <div className="w-fit px-3.5 py-1.5 mb-1 text-sm rounded bg-white/10 backdrop-blur-md text-white border border-white/20">
             <p className="font-medium text-white">{tag}</p>
