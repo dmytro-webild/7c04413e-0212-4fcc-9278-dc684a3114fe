@@ -12,12 +12,15 @@ export default function HeroSection(): React.JSX.Element {
               <HeroOverlay
           tag="Tu agencia web de confianza"
           keywords={[
-            "Diseño web a medida",
-            "Adaptado a móvil",
-            "SEO para Google",
-            "Reservas online",
-            "Negocios locales",
-            "Soporte continuo",
+            "diseño web profesional",
+            "diseño web para empresas",
+            "agencia de diseño web",
+            "creación de páginas web",
+            "páginas web para negocios",
+            "diseño web personalizado",
+            "diseño web para pequeñas empresas",
+            "desarrollo web para empresas",
+            "diseño web Barcelona",
           ]}
           title="Tu negocio merece una web que atraiga clientes"
           description="Creamos webs profesionales, rápidas y adaptadas a móviles para ayudarte a destacar, transmitir confianza y vender más en tu localidad."
