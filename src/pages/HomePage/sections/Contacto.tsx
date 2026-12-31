@@ -32,6 +32,10 @@ const ContactoInline = () => {
                 className="md:max-w-8/10 text-5xl 2xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
               />
 
+              <p className="md:max-w-7/10 text-lg md:text-xl leading-snug text-center text-balance">
+                Escríbenos para crear tu página web profesional o pedir un presupuesto de página web para empresa sin compromiso.
+              </p>
+
               <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
                 <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
               </div>

@@ -23,7 +23,7 @@ export default function HeroSection(): React.JSX.Element {
             "diseño web Barcelona",
           ]}
           title="Tu negocio merece una web que atraiga clientes"
-          description="Creamos webs profesionales, rápidas y adaptadas a móviles para ayudarte a destacar, transmitir confianza y vender más en tu localidad."
+          description="Nos encargamos de crear tu página web profesional, rápida y adaptada a móviles. Diseñamos webs para empresas y una página web para autónomos pensadas para transmitir confianza, aparecer en Google y vender más."
           primaryButton={{
             text: "Solicitar presupuesto gratis",
             href: "#cta",

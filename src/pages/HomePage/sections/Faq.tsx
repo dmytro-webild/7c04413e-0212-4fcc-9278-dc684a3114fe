@@ -12,8 +12,28 @@ export default function FaqSection(): React.JSX.Element {
               <FaqSimple
           tag="Dudas frecuentes"
           title="¿Tienes preguntas?"
-          description="Aquí resolvemos las dudas más comunes de nuestros clientes."
+          description="Resolvemos lo que más nos preguntan sobre cuánto cuesta hacer una página web, plazos, soporte y cómo crear tu web paso a paso."
           items={[
+            {
+              question: "¿Cuánto cuesta hacer una página web?",
+              answer: "El precio varía según el tipo de web, el número de páginas y las funciones que necesites (como reservas, catálogo o formularios personalizados). Preparamos un presupuesto a medida y transparente sin compromiso para que conozcas la inversión exacta antes de empezar.",
+            },
+            {
+              question: "¿Cómo pedir un presupuesto de página web para empresa?",
+              answer: "Solo tienes que escribirnos a hola@monixagency.com o pulsar en el botón de presupuesto contándonos a qué se dedica tu empresa y qué objetivos quieres conseguir. Te respondemos con una propuesta clara y adaptada a tu proyecto.",
+            },
+            {
+              question: "¿Qué necesito para hacer una página web para mi negocio?",
+              answer: "No necesitas conocimientos técnicos. Basta con explicarnos qué servicios ofreces, a qué clientes quieres llegar y enviarnos tu logotipo o fotos si ya los tienes. Nosotros nos encargamos del diseño, la estructura para Google y toda la puesta en marcha.",
+            },
+            {
+              question: "¿Hacéis página web para autónomos y pequeños negocios?",
+              answer: "Sí. Diseñamos tanto webs corporativas para empresas como una página web para autónomos, freelances y comercios locales, adaptando la estructura y el presupuesto a las necesidades reales de tu actividad.",
+            },
+            {
+              question: "¿Por qué crear una página web profesional en lugar de usar una plantilla gratuita?",
+              answer: "Una plantilla genérica suele ser más lenta, difícil de posicionar en Google y transmite menos confianza. Al crear una página web profesional a medida obtienes rapidez, diseño adaptado a móviles y una estructura pensada para convertir visitas en clientes.",
+            },
             {
               question: "¿Cuánto tarda en estar lista mi web?",
               answer: "Trabajamos de forma ágil para que tu web esté online lo antes posible, cuidando cada detalle.",

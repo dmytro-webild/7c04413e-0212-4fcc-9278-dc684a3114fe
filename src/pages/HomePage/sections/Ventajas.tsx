@@ -22,7 +22,7 @@ CEO Alex HP"
                 {
                   name: "Trato Cercano",
                   role: "Personalización",
-                  detail: "Escuchamos tu historia para reflejarla en tu web.",
+                  detail: "Escuchamos tu historia para reflejarla al hacer la página web de tu negocio.",
                   imageSrc: "https://images.pexels.com/photos/7679865/pexels-photo-7679865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
                 },
                 {
@@ -34,7 +34,7 @@ CEO Alex HP"
                 {
                   name: "Precios Claros",
                   role: "Transparencia",
-                  detail: "Sabrás exactamente cuál será la inversión",
+                  detail: "Te damos un presupuesto de página web para empresa o autónomo claro desde el inicio, sin sorpresas.",
                   imageSrc: "https://images.pexels.com/photos/32238893/pexels-photo-32238893.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
                 },
                 {

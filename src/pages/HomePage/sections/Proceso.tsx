@@ -12,24 +12,24 @@ export default function ProcesoSection(): React.JSX.Element {
               <MetricsMediaCards
           tag="Cómo trabajamos"
           title="Un proceso sencillo y claro"
-          description="Sin complicaciones técnicas. Nos encargamos de todo de principio a fin."
+          description="Sin complicaciones técnicas. Nos encargamos de crear una página web profesional para tu negocio de principio a fin."
           metrics={[
             {
               value: "01",
               title: "Conectamos",
-              description: "Hablas con nosotros para entender las metas de tu negocio.",
+              description: "Hablas con nosotros, resolvemos cuánto cuesta hacer una página web según tu caso y definimos las metas de tu negocio.",
               imageSrc: "https://images.pexels.com/photos/2882568/pexels-photo-2882568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
             },
             {
               value: "02",
               title: "Diseñamos",
-              description: "Preparamos una propuesta adaptada a tu estilo.",
+              description: "Preparamos una propuesta adaptada a tu marca, ya sea para tu empresa o para tu página web de autónomo.",
               imageSrc: "https://images.pexels.com/photos/442161/pexels-photo-442161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
             },
             {
               value: "03",
               title: "Desarrollamos",
-              description: "Construimos tu web y revisamos cada detalle contigo.",
+              description: "Construimos tu web rápida, optimizada para Google y revisamos cada detalle contigo.",
               imageSrc: "https://images.pexels.com/photos/267414/pexels-photo-267414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
             },
             {
