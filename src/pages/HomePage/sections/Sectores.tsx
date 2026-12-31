@@ -12,7 +12,7 @@ export default function SectoresSection(): React.JSX.Element {
               <FeaturesRevealCardsBento
           tag="Especialistas en negocios locales"
           title="Impulsamos tu sector"
-          description="Sabemos qué necesita cada tipo de negocio para destacar."
+          description="Sabemos qué necesita cada tipo de negocio para destacar, ya sea una empresa consolidada o un autónomo que necesita su propia página web."
           items={[
             {
               title: "Restaurantes",
@@ -52,7 +52,7 @@ export default function SectoresSection(): React.JSX.Element {
             },
             {
               title: "Otros servicios",
-              description: "Diseños a medida para cualquier tipo de negocio.",
+              description: "Diseños a medida para autónomos, despachos y cualquier tipo de empresa.",
               href: "#contacto",
               imageSrc: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
             },

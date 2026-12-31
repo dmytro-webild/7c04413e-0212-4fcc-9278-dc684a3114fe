@@ -10,10 +10,10 @@ export default function CtaSection(): React.JSX.Element {
     <div id="cta" data-section="cta">
         <SectionErrorBoundary name="cta">
               <ContactCta
-          tag="Es el momento"
-          text="¿Listo para que tu negocio dé el salto online?"
+          tag="Presupuesto sin compromiso"
+          text="¿Listo para hacer la página web de tu negocio? Pide tu presupuesto hoy"
           primaryButton={{
-            text: "Quiero mi web",
+            text: "Pedir presupuesto",
             href: "#contacto",
           }}
           secondaryButton={{

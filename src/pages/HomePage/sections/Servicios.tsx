@@ -12,38 +12,38 @@ export default function ServiciosSection(): React.JSX.Element {
         <SectionErrorBoundary name="servicios">
               <AboutFeaturesSplit
           tag="Nuestra propuesta"
-          title="Todo lo que necesitas para triunfar online"
-          description="Creamos soluciones digitales completas pensadas para que tú te preocupes solo de gestionar tu negocio mientras tu web trabaja para ti."
+          title="Servicios para crear una página web profesional"
+          description="Tanto si buscas hacer una página web para tu negocio como una página web para autónomos, creamos soluciones digitales completas para que tú te preocupes solo de atender a tus clientes mientras tu web trabaja para ti."
           items={[
             {
               icon: Layout,
               title: "Diseño web a medida",
-              description: "Creamos un diseño único que refleja la esencia de tu marca.",
+              description: "Creamos un diseño único para empresas, pymes y negocios locales que refleja la esencia de tu marca.",
             },
             {
               icon: Smartphone,
               title: "Webs adaptadas a móvil",
-              description: "Tus clientes te verán perfecto desde cualquier dispositivo.",
+              description: "Tus clientes verán tu página web para negocios perfecta desde cualquier móvil, tablet u ordenador.",
             },
             {
               icon: Search,
               title: "Optimización para Google",
-              description: "SEO básico para que aparezcas cuando te busquen.",
+              description: "SEO básico para que tu web aparezca cuando te busquen en Google.",
             },
             {
               icon: Calendar,
               title: "Reservas y pedidos",
-              description: "Gestión sencilla de citas, reservas o pedidos online.",
+              description: "Gestión sencilla de citas, reservas o pedidos online sin complicaciones.",
             },
             {
               icon: MessageCircle,
-              title: "Integración total",
-              description: "Botón de Contacto: hola@monixagency.com y formularios de contacto directos.",
+              title: "Presupuesto e integración total",
+              description: "Formularios directos para solicitar tu presupuesto de página web para empresa o contactar en hola@monixagency.com.",
             },
             {
               icon: Settings,
               title: "Mantenimiento y soporte",
-              description: "Tu web siempre al día, segura y funcionando al 100%.",
+              description: "Tu web siempre al día, segura y funcionando al 100%, tanto si eres empresa como autónomo.",
             },
           ]}
           textAnimation="slide-up"

@@ -12,7 +12,7 @@ export default function ProblemaSection(): React.JSX.Element {
               <FeaturesComparison
           tag="La realidad"
           title="¿Por qué tu negocio necesita un cambio?"
-          description="Una web anticuada o inexistente es una oportunidad perdida cada día."
+          description="Si alguna vez has buscado «hacer página web para mi negocio», sabes que una web anticuada o inexistente es una oportunidad perdida cada día."
           negativeItems={[
             "Clientes que buscan en Google y no te encuentran",
             "Webs que no cargan o se ven mal en el móvil",
@@ -20,10 +20,10 @@ export default function ProblemaSection(): React.JSX.Element {
             "Transmisión de poca confianza a nuevos clientes",
           ]}
           positiveItems={[
-            "Imagen profesional y moderna que transmite seguridad",
-            "Web optimizada para móviles y Google",
+            "Imagen profesional para empresas y autónomos que transmite seguridad",
+            "Web optimizada para móviles y búsquedas en Google",
             "Captación constante de clientes desde internet",
-            "Facilidad para que te reserven o te contacten",
+            "Facilidad para que te reserven, te contacten o pidan presupuesto",
           ]}
           textAnimation="fade-blur"
         />
